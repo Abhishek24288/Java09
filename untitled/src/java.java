@@ -1,0 +1,8 @@
+//public class B extends A{
+//    public void sum(int x,int y)
+//    {
+//        int z=x+y;
+//        System.out.println("Sum in clasa B is "+z)
+//    }
+//
+//}
